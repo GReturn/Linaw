@@ -6,7 +6,7 @@ import ExtensionExplain from "./ExtensionExplain";
 // import ExtensionDictionary from "./ExtensionDictionary";
 import logoLinaw from "../../assets/logo-linaw.svg";
 
-const WEB_APP_URL = import.meta.env.VITE_WEB_URL || "http://localhost:5173";
+const WEB_APP_URL = import.meta.env.VITE_WEB_URL || "https://linaw-app.vercel.app";
 
 export default function SidePanel() {
   const { user, loading, logout } = useAuth();
